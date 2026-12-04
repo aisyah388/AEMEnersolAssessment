@@ -1,0 +1,6 @@
+@AEMEnersolAssessment_HostAddress = http://localhost:5188
+
+GET {{AEMEnersolAssessment_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
