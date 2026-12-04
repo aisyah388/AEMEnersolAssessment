@@ -18,6 +18,8 @@ builder.Services.AddScoped<SyncPlatformWellHandler>();
 
 var app = builder.Build();
 
+SyncPlatformWellEndpoint.Map(app);
+
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())
 {
