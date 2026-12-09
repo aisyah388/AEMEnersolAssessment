@@ -362,6 +362,5 @@ MigrationBackup/
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
 
-# ignore appsettings.json
-appsettings.json
-appsettings.*.json
+appsettings.Development.json
+appsettings.Local.json
